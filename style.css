@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header{
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+
+.logo{
+    text-decoration: none;
+    color: rgb(95, 44, 44);
+    font-size: 30px;
+    font-weight: 700;
+}
+nav a{
+    text-decoration: none;
+    font-size: 25px;
+    color: rgb(95, 44, 44);
+    padding: 0 20px;
+    font-weight: 700;
+}
+
+section{
+    padding: 100px 200px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(imges/joo.jpeg)no-repeat ;
+    background-size: cover;
+    background-position: right top;
+    
+}
+
+.main h2{
+    color: #fff;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.main h2 span{
+    display: inline-block;
+    margin-top: 25px;
+    font-size:0.9em ;
+    color: rgb(105, 59, 59);
+    font-weight: 500;
+}
+.main h3{
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.main-btn{
+    color: #fff;
+    text-decoration: none;
+    background-color: rgb(133, 92, 92);
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em;
+    margin-left: 15px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+
+}
+
+.main-btn:hover{
+    background-color: rgb(126, 33, 33);
+    transform: scale(1.1);
+
+}
+
+.social-icons a{
+    color: #676892;
+    font-size: 1.3em;
+    padding-left: 30px;
+}
+
+/* ===== PHOTOS SECTION ===== */
+
+.photos-section {
+    padding: 100px clamp(24px, 12vw, 200px);
+    background: #080f1c;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Heading */
+
+.photos-heading {
+    margin-bottom: 45px;
+}
+
+.photos-heading span {
+    color: #4289e8;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.photos-heading h2 {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.photos-heading p {
+    color: #aab8ca;
+    font-size: 17px;
+}
+
+/* Gallery Grid */
+
+.photos-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 220px 220px;
+    gap: 18px;
+}
+
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+
+    background:
+        linear-gradient(135deg, #18345c, #101b30);
+
+    display: flex;
+    align-items: flex-end;
+    padding: 22px;
+
+    transition: 0.4s ease;
+}
+
+.photo-card span {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+}
+
+.photo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 80, 200, 0.2);
+}
+
+.featured {
+    grid-row: span 2;
+    background:
+        linear-gradient(0deg, rgba(0,0,0,.65), transparent),
+        linear-gradient(135deg, #244b7d, #101b30);
+}
+
+.photo-two {
+    background: linear-gradient(135deg, #183d68, #142137);
+}
+
+.photo-three {
+    background: linear-gradient(135deg, #263c5c, #111b2c);
+}
+
+.photo-four {
+    background: linear-gradient(135deg, #102d50, #202b40);
+}
+
+.photo-five {
+    background: linear-gradient(135deg, #1d426b, #111b2c);
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .photos-section {
+        padding: 75px 22px;
+    }
+
+    .photos-heading h2 {
+        font-size: 36px;
+    }
+
+    .photos-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 160px 160px;
+        gap: 12px;
+    }
+
+    .featured {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .photo-card {
+        padding: 15px;
+    }
+
+    .photo-card span {
+        font-size: 15px;
+    }
+}
+
+.photo-card.featured {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+}
+
+.photo-card.featured img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    border-radius: inherit;
+}
+
+.photo-card.featured span {
+    position: absolute;
+    z-index: 2;
+    bottom: 20px;
+    left: 24px;
+}
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: inherit;
+}
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.photo-card span {
+    position: absolute;
+    left: 24px;
+    right: auto;
+    bottom: 20px;
+    z-index: 5;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+/* Enlarge small photo cards */
+.photos-grid {
+    grid-template-rows: repeat(2, 260px);
+    gap: 18px;
+}
+
+.photo-card:not(.featured) {
+    min-height: 260px;
+}
+
+.photo-card.featured {
+    grid-row: span 2;
+}
+/* Make images fill their cards */
+.photo-card {
+    padding: 0 !important;
+    overflow: hidden;
+    position: relative;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* Keep titles above images */
+.photo-card span {
+    z-index: 5;
+    left: 20px;
+    bottom: 18px;
+}
+
+
+
+
+
+/* Photo hover effect */
+.photo-card {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.photo-card img {
+    transition: transform 0.5s ease;
+}
+
+.photo-card:hover img {
+    transform: scale(1.06);
+}
+
+/* Dark gradient behind titles */
+.photo-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.65),
+        transparent 45%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
+.photo-card span {
+    z-index: 2;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.lightbox button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 38px;
+    cursor: pointer;
+    padding: 15px;
+}
+
+.lightbox .close {
+    top: 20px;
+    right: 30px;
+}
+
+.lightbox .prev {
+    left: 20px;
+}
+
+.lightbox .next {
+    right: 20px;
+}
